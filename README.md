@@ -48,3 +48,4 @@ A Chrome extension that translates Japanese subtitles on Netflix to English in r
 ## License
 
 MIT — see [LICENSE](LICENSE)
+# netflix-translator-
